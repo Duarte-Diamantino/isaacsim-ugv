@@ -1,0 +1,2084 @@
+#usda 1.0
+(
+    defaultPrim = "scene"
+    subLayers = [
+        @forest_large.usda@
+    ]
+)
+
+over "scene"
+{
+    over "Meshes"
+    {
+        over "Sketchfab_model"
+        {
+            over "root"
+            {
+                over "GLTF_SceneRootNode"
+                {
+                    over "Ground_2666" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_013_0" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_001_2669" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_2671" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_002_2673" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.06499999761581421, 0, 0, 0), (0, -1.0958180141074083e-8, 0.06499999761581421, 0), (0, -0.06499999761581421, -1.0958180141074083e-8, 0), (2.00989493306721, -0.31176982677746384, -5.826238410790107, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_003_2675" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.09749999642372133, 0, 0, 0), (0, -1.643727109978954e-8, 0.09749999642372133, 0), (0, -0.09749999642372133, -1.643727109978954e-8, 0), (-1.0940977978670219, -0.3117697752294014, -4.2332584874620105, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_004_2677" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_005_2679" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_006_2681" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.040957599878311164, 5.24952081804031e-10, -0.028678819537162784, 0), (0.028678819537162784, -8.67292193618141e-9, 0.040957599878311164, 0), (-4.544567833164593e-9, -0.04999999701976777, -7.405541957439255e-9, 0), (4.341098726196057, -0.31176984508568084, -2.9615894963846943, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_007_2683" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.0637662336230278, 1.5176876422273724e-9, -0.05369585752487183, 0), (0.05369585752487183, -1.4406748682915806e-8, 0.0637662336230278, 0), (-8.118782979238404e-9, -0.0833629295229912, -1.1997631332860694e-8, 0), (3.8798587815557743, -0.29178515003839134, -4.542927037698963, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_008_2685" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.07955200970172883, 1.8934018797267527e-9, -0.06698863953351974, 0), (0.06698863953351974, -1.7973238897184277e-8, 0.07955200970172883, 0), (-1.0128643701534658e-8, -0.10400000214576723, -1.496772839004734e-8, 0), (0.15801420759893356, -0.28683777888470713, -6.460971004119558, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_009_2687" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_010_2689" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.04972000420093537, 1.1833760638069182e-9, -0.041867896914482124, 0), (0.041867896914482124, -1.1233273866650963e-8, 0.04972000420093537, 0), (-6.330401980392254e-9, -0.06499999761581421, -9.35482979969038e-9, 0), (-5.980214987680293, -0.2961873363986036, -0.8964536243087003, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_011_2691" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.09749983996152879, -1.729959925311775e-12, -0.00016990651783999058, 0), (0.00016990651783999058, -1.643727642886006e-8, 0.09749983996152879, 0), (-3.0374071313676865e-11, -0.09749999642372133, -1.6437249783507468e-8, 0), (3.895406124816446, -0.2883960541179485, -1.1178445985225696, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_012_2693" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-0.06891524791717529, -6.328157442503368e-11, 0.012275490909814836, 0), (-0.012275490909814836, -1.1852693937441929e-8, -0.06891524791717529, 0), (2.1408388395371958e-9, -0.06999999284744263, 1.165792262725063e-8, 0), (4.4889653439811985, -0.2949886861862411, 0.45471155273946773, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_014_2695" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (0.05734063684940339, 7.34932892321183e-10, -0.04015034437179566, 0), (0.04015034437179566, -1.214209000011124e-8, 0.05734063684940339, 0), (-6.362395055248272e-9, -0.06999999284744263, -1.0367758207507906e-8, 0), (-2.2384626298343613, -0.3117698111705297, 3.469774902951424, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_015_2697" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-0.020871158689260486, -1.8688196823379857e-10, -0.07789225876331331, 0), (0.07789225876331331, -1.6992581564068132e-8, -0.020871158689260486, 0), (-1.6365202526458233e-8, -0.08063998818397523, 4.578515344633161e-9, 0), (-0.1721137061895981, -0.3117697732289019, 4.046427712983553, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_016_2699" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_017_2701" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_018_2703" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-0.06455107778310776, 2.3349022715279948e-9, 0.06455112993717194, 0), (-0.06455112993717194, -1.569106622412164e-8, -0.06455107778310776, 0), (9.444239168487913e-9, -0.09128905087709428, 1.2746281363718028e-8, 0), (-4.0678716686234155, -0.31176976691556263, -4.589529453414536, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_019_2705" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_020_2707" (
+                        active = true
+                    )
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-0.00865764357149601, -2.0536810030336028e-9, -0.09895727038383485, 0), (0.09895727038383485, -2.0832359837186235e-8, -0.00865764357149601, 0), (-2.0574095316305833e-8, -0.09933526068925859, 3.861526653992087e-9, 0), (-6.0955780579683365, -0.31176972096184474, -0.5986666285414691, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Bark_021_2709" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Bark_022_2711" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "Grass_B_Low_Dense_2"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (11.961659747362136, -0.3032597472619305, 0.004553699493408204, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_094_8"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.9312310210649866, -0.3061920327525476, 5.657007904410932, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_095_10"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.866707181001806, -0.3061920317380548, 5.758318635146167, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_097_13"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.627278847467178, -0.30676936191177423, 5.242990138884632, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_104_20"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.413946241999708, -0.30676936282126366, 3.3212315349465618, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_153_27"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.312347318100904, -0.3061920317380548, -3.9976609990208973, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_154_28"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-4.213528447378404, -0.30676936191177423, -4.099025079850111, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_196_42"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.524931268041656e-8, 0, 0.6554382443428041, 0), (0, 0.6554383039474488, 0, 0), (-0.6554382443428041, 0, 5.524931268041656e-8, 0), (3.6001548746945615, -0.30619203021631564, 4.79064628696171, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_198_45"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.524931268041656e-8, 0, 0.6554382443428041, 0), (0, 0.6554383039474488, 0, 0), (-0.6554382443428041, 0, 5.524931268041656e-8, 0), (3.4167610116452707, -0.30676936145702954, 4.836487176367129, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_199_47"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.4248900363557286, -0.3067693619117742, 4.898312356825914, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_209_68"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.055738591490512, -0.3061920327525476, 3.1120164119810996, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_226_89"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.7103840771716285, -0.30676936282126366, -3.7183968754630286, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_226_90"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (4.539081573213055, -0.306192033259794, -3.711671142138929, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_227_91"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (4.698734945291195, -0.3067693637307531, -3.4890631885228016, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_229_95"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (3.7434108250720555, -0.3061920327525476, -4.53554413680125, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_243_101"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-0.32897541956898996, -0.3061920317380548, -5.455404643735253, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_246_107"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-2.283295370076991, -0.30619203173805476, -4.931404665787672, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_255_125"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-5.256155634855129, -0.3061920317380548, -1.7145052707986579, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_256_127"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-5.183358240943681, -0.3061920327525476, -2.130797176002887, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_259_132"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.193454890583911, -0.3067693628212636, 3.361061218250394, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_260_135"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-3.521412660321789, -0.30619203072356194, 4.275868149040412, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_263_137"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-1.0454566058117696, -0.3067693628212636, 5.410344770349961, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_275_161"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (0.41383309429146664, -0.30676936373075303, 5.416148308012197, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_277_166"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (1.409025453162219, -0.3061920317380548, 5.2318412974268576, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_283_177"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.785368770698851, -0.3067693628212636, 2.6902412919182583, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_286_184"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (5.29366493132224, -0.30619203173805476, 0.8043503605528132, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_293_198"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.290387295046255, -0.30619203072356194, -3.4641367719190628, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_298_208"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.880523251671066, -0.3061920327525476, -4.684010820030598, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_307_225"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-2.291009646316225, -0.30676936282126355, -4.533008310399552, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_310_231"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-2.911366134022631, -0.30676936282126366, -3.9442882270926236, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_312_236"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-3.706988669370509, -0.30619203173805476, -3.4425558365182622, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_321_253"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.983580117558398, -0.30676936282126366, -0.9422710032576317, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_323_257"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-4.967728953905326, -0.30676936373075303, 0.22566014239520704, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_329_270"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.039156485962843, -0.3061920317380548, 3.0281126215845724, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_332_276"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.43594675199983, -0.3061920317380548, 3.7510450556666033, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_333_277"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-2.7085497432424845, -0.30676936373075303, 4.316695240232655, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_338_288"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.383443610501315, -0.3061920317380548, 5.010873623171486, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_340_291"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (1.0174370708405112, -0.3067693637307531, 4.953912761718288, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_343_298"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.0116644130468626, -0.3061920317380548, 4.643051452913918, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_344_299"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.1770667499826137, -0.3067693637307531, 4.505591085645864, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_351_314"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (5.042118119377364, -0.3061920327525476, 0.6965724424129458, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_357_325"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.11142963790289, -0.3067693637307531, -0.07155089089249117, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_361_334"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.356215904512807, -0.306192030723562, -2.299375133277705, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_366_343"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.524931268041656e-8, 0, 0.6554382443428041, 0), (0, 0.6554383039474488, 0, 0), (-0.6554382443428041, 0, 5.524931268041656e-8, 0), (3.3740667767972483, -0.3067693614570295, -3.676303455880796, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_371_354"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-0.017977952724890164, -0.306192030723562, -4.498100356818965, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_374_359"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-0.4087461880196712, -0.30676936282126366, -4.4987261505240195, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_379_369"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-3.9670485072805706, -0.30676936373075303, -2.1412264316347156, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_382_376"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-4.429148722623683, -0.30619203173805476, -0.7784455455140816, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_392_395"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.626706605290332, -0.30676936282126366, 2.6815341501122725, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_398_407"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-2.361030774449268, -0.30676936282126366, 3.838402584064603, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_402_416"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.3671564115762458, -0.3061920317380548, 4.25938579587046, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_404_420"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.2172794686079281, -0.3061920317380548, 4.483895607271828, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_408_428"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (1.2152915472305732, -0.30619203325979405, 4.293241043489517, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_410_431"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (1.2523681821762658, -0.30676936373075314, 4.345778015166775, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_412_436"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.233880661989355, -0.3061920317380548, 1.5971467935247676, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_425_461"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.515538162852369, -0.30676936282126366, -1.1416126818770165, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_429_470"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (3.985127973011823, -0.30619203325979405, -1.9514242454356543, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_435_482"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.9771836748372547, -0.3061920317380548, -3.3146530426339855, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_441_494"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.0915938629388555, -0.3061920317380548, -3.8360064313023914, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_445_502"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-2.8653368959177503, -0.30619203173805476, 2.962248631636645, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_447_505"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-1.3318373259503193, -0.3067693628212636, 3.896919944681625, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_449_509"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-0.6319337478627346, -0.30676936282126366, 3.9364942817574744, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_453_518"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.074899052757493, -0.3061920327525476, 0.6793510869747134, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_454_519"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.007333941232437, -0.3067693619117743, 0.7017091301642326, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_459_529"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (4.18966688536993, -0.30676936373075314, -0.05564735391710741, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_464_540"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.744681881227895, -0.30619203072356194, -1.7411574170606636, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_466_543"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.1386842197702123, -0.30676936373075303, -2.420254680421642, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_466_544"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.383350514549484, -0.3061920327525476, -2.3399698539966614, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_469_550"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.7129429807912344, -0.3061920317380548, -3.0244210995034924, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_471_553"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.0891341635237555, -0.30676936282126366, -3.4358416767233613, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_478_567"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-0.128185110946352, -0.30676936282126355, -3.489194366536637, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_487_584"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.2865297264383027, -0.3067693637307531, -1.470451399591259, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_490_590"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (2.8194943372807053, -0.3067693641854978, -2.114525720161183, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_494_599"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.9836739531938932, -0.3061920327525476, -3.066941098808673, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_495_601"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (1.2606469736814756, -0.30619203173805487, -3.3913834378331535, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_499_609"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-0.08037668406088774, -0.30619203072356194, -3.229697494270137, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_507_624"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.0080775721458637, -0.30619203072356205, -0.7743052647130991, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_512_634"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.038388656753768, -0.3061920327525476, -2.2740514560932192, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_514_638"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (2.2129196876800967, -0.30619203325979405, -2.326566509801804, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_521_652"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.7924978719473144, -0.3061920317380547, -0.08781297432478526, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_524_657"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (2.4984087178819125, -0.30676936191177434, -1.243050250653181, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_525_659"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.4619430967818117, -0.30676936282126366, -1.0218406648749108, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_527_664"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.4325258246843713, -0.3061920327525476, -2.2582723900074035, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_538_684"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (1.3228106966268054, -0.30619203173805476, -1.9698570764856087, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_539_685"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.5766167587564175, -0.3067693637307531, -1.4763166873720202, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_549_704"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.5680167621896448, -0.3067693637307531, -1.9931577890184438, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_555_716"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (2.3450138513645675, -0.3067693641854978, -1.0898433056294752, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_555_717"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (2.2308748715503266, -0.3061920327525476, -1.1530082738785812, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_557_721"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.647961854118576, -0.3061920327525476, -0.40064926588478383, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_562_729"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (0.49148769997945785, -0.30676936373075314, -2.9854281634983875, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_566_738"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (0.9829834094296923, -0.30619203173805476, -2.802701405365919, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_585_776"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (2.8706542012342946, -0.30619203325979394, -0.6322399301905347, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_587_780"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (2.8128314488513517, -0.3061920327525477, -0.404986647406108, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_607_818"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049855430655954e-7, 0, 0.6554378271102906, 0), (0, 0.6554378867149354, 0, 0), (-0.6554378271102906, 0, -1.1049855430655954e-7, 0), (1.6320629358273109, -0.3061920337670404, -3.092611579415325, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_612_827"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.524931268041656e-8, 0, 0.6554382443428041, 0), (0, 0.6554383039474488, 0, 0), (-0.6554382443428041, 0, 5.524931268041656e-8, 0), (1.7055766530484684, -0.3067693614570295, -2.8640171742951037, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_624_852"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.7582407460928224, -0.3061920317380548, -1.9186936900227891, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_625_853"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.6550826970141586, -0.30676936282126355, -2.0608736248831945, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_628_859"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.134402746821485, -0.30676936282126355, -1.7859085531347982, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_631_865"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.3294148872010654, -0.3067693619117742, -1.3604517194069958, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_635_874"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.2844861016989015, -0.30619203173805487, -0.9241562411397324, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_640_883"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (3.3130740585266687, -0.3067693637307532, -0.40527256438110815, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_653_909"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (0.1125294793050938, -0.30676936282126355, 3.3238016871590426, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_663_930"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (0.30370801524202407, -0.306192030723562, -3.8579218194501905, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_671_946"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (1.2423640952825803, -0.3061920317380548, -3.570851497372948, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_677_957"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (1.5162260237734968, -0.30676936282126366, -3.5767357560019697, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_681_965"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (2.502607077902899, -0.3067693641854978, -3.340700313244598, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_682_967"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (2.2097353881064516, -0.30676936418549783, -3.2602795807464293, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_684_972"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (2.1679496998108343, -0.306192033259794, -3.1472476764506685, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_689_981"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (2.8637323329560704, -0.3067693619117742, -2.8121107789315323, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_694_992"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (3.449455498991733, -0.3061920327525476, -2.100564841070659, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_696_996"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (3.3698208326614814, -0.30619203325979405, -1.990117721158921, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_699_1001"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.3726034588144014, -0.30676936373075303, -1.719713613298229, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_705_1014"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (3.4980914583455553, -0.30619203173805465, -1.2359370745019662, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_708_1019"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.5822224089156016, -0.30676936282126366, -1.0343986125105618, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_712_1027"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.9811180540572026, -0.30676936282126355, -0.48813911391437004, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_715_1034"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.7970509038687013, -0.3061920317380548, -0.639254985770546, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_716_1035"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.7170993274972624, -0.30676936373075303, -0.043675622996381204, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_718_1040"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.957342623305347, -0.30619203173805476, 0.30574932841364294, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_722_1047"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (3.8592414323887376, -0.3067693641854978, 0.021318151372687843, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_723_1050"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.004411791124745, -0.306192030723562, 0.9573001220209099, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_726_1056"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (1.3274865379582872, -0.3061920317380547, 3.5853964053793215, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_729_1062"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (0.5778581483749587, -0.30619203072356194, 4.0976561262590385, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_730_1063"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.39514170374973806, -0.30676936282126366, 3.728887727726103, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_731_1065"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (0.7338835182129478, -0.3067693637307531, 3.7491889267268332, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_735_1074"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-0.46878646693779075, -0.3061920327525476, 3.8773496822124454, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_741_1086"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.1294552935838444, -0.3061920317380548, 3.6629262164026875, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_744_1092"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.6455297722100957, -0.3061920317380548, 3.6084293082148213, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_745_1094"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (-1.7663085704528376, -0.3061920332597941, 3.3947194770985254, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_746_1095"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-1.4767301616729167, -0.30676936373075314, 3.5468675403895524, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_756_1115"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-0.7810360011059589, -0.30676936282126355, -3.946198150716324, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_761_1126"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-0.08731439924406506, -0.3061920327525477, -3.9117371356873587, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_765_1134"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.07580069018604926, -0.3061920317380548, -4.534048776349389, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_768_1140"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (0.018110948815138746, -0.30619203325979405, -4.326850108701645, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_773_1149"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (1.2704964343112166, -0.30676936282126366, -4.051084730229874, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_773_1150"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (1.4099747405767697, -0.3061920317380548, -4.15525272341665, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_778_1160"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (2.612891292027326, -0.306192033259794, -3.6253116889781345, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_781_1166"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.6545708171312707, -0.3061920327525476, -3.473987130760577, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_783_1169"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (2.8701083126007654, -0.3067693637307531, -3.3468486518559315, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_786_1175"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (3.5354906979602037, -0.30676936282126366, -3.0355811806540682, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_790_1183"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (3.0702540819248703, -0.3067693641854978, -2.97941000131963, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_791_1185"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.409529204035841, -0.30676936282126366, -2.684254714977145, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_791_1186"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.287317274370595, -0.30619203072356194, -2.589006261588862, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_795_1193"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.388941282893262, -0.30676936282126366, -2.518693849574923, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_795_1194"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.0435398570482635, -0.3061920327525476, -2.3161054893726383, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_798_1200"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.7381430132774556, -0.30619203072356194, -2.3264955804365184, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_804_1211"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (4.434288973158941, -0.3067693641854979, -1.3742893187148744, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_817_1237"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049855430655954e-7, 0, 0.6554378271102906, 0), (0, 0.6554378867149354, 0, 0), (-0.6554378271102906, 0, -1.1049855430655954e-7, 0), (4.21537308130054, -0.3067693646402425, -0.06516530843538954, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_819_1241"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (4.204309410294011, -0.3067693641854978, -0.31125338940022707, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_821_1245"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.434233230690306, -0.30676936282126355, 0.12521952966640443, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_822_1247"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (4.363929886063054, -0.3067693641854978, 0.2893723401606251, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_829_1262"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.38252925779929, -0.3061920317380548, 0.8882029973669305, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_830_1263"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.324861569177384, -0.3067693619117742, 1.0641119507513908, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_839_1281"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (1.3793733426581243, -0.30676936282126366, 4.457380702961088, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_839_1282"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (1.6239704602344087, -0.3061920327525476, 4.201868458947652, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_857_1317"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (-0.7159066731270688, -0.3067693641854979, 4.230776050891145, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_858_1319"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-1.0922877844769308, -0.3067693628212636, 4.039368799128037, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_860_1323"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-1.5489611205059834, -0.3067693628212636, 4.017285850443344, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_879_1361"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-3.3424851473767108, -0.30676936282126366, 3.21934569159935, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_885_1374"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-3.896298743110429, -0.3061920327525476, 1.8596886829143497, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_886_1375"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-4.252158504386599, -0.30676936282126355, 1.712209561266403, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_888_1380"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.968160869050001, -0.30619203173805487, 1.508918137827553, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_894_1392"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-4.595398188294644, -0.30619203275254764, -0.4251569188027449, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_895_1393"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.200612931584278, -0.30676936282126366, -0.05264245061218678, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_898_1399"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-4.387552124029485, -0.30676936373075314, -0.966385790794835, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_899_1402"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (-3.9514625554763367, -0.30619203325979405, -2.0600388809031838, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_901_1406"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.740295840668653, -0.3061920317380547, -2.580482868871056, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_903_1409"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.7039997628678467, -0.30676936282126366, -2.770575449001193, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_907_1418"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.5758087171792732, -0.30619203173805487, -4.320853976926171, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_908_1420"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-0.8487797269571792, -0.30619203173805476, -4.160453776200269, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_913_1430"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-0.1902493425424202, -0.3061920327525476, -4.355498294472126, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_917_1438"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (0.15592519775907573, -0.30619203072356194, -4.813078860999873, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_922_1447"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.9175481864462716, -0.3067693628212636, -4.761396381389498, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_924_1451"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.2366179889962854, -0.3067693637307531, -4.748011228349498, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_925_1453"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.263795871401868, -0.30676936282126366, -4.269327375423312, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_937_1478"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (3.7137742990768863, -0.306192033259794, -3.2597746177501072, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_940_1483"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (3.642932743376837, -0.3067693641854978, -3.1620553700072938, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_943_1490"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (4.310937833512737, -0.306192033259794, -2.3312054677386, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_947_1497"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.41697215502717, -0.3067693637307531, -1.848028632905773, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_951_1506"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.588990257811573, -0.3061920317380548, -1.6403063103764879, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_952_1507"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.424570793251341, -0.30676936282126355, -1.7234263153891758, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_959_1522"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.779212235045459, -0.3061920317380548, -0.5963674888223038, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_968_1539"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (5.074662775449533, -0.3067693637307531, 0.07075395593375834, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_970_1544"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.66118116215746, -0.30619203072356194, 0.3461469902975059, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_977_1557"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.791857571269118, -0.30676936282126366, 1.2605330018883951, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_980_1563"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.590327257566233, -0.30676936373075314, 1.24061765978069, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_983_1570"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.5201545706044675, -0.3061920317380548, 1.6709600650472896, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_990_1583"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (4.215771622008429, -0.3067693641854979, 2.199397781695587, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1003_1609"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (1.0645324414435489, -0.3067693641854979, 4.70112259706424, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1003_1610"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (1.139597892216535, -0.30619203325979405, 4.704635973375382, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1011_1625"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (0.5012294117015058, -0.3067693628212636, 4.85993464271019, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1011_1626"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (0.22094665088104176, -0.30619203275254764, 4.723935480475995, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1020_1643"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-1.818412380445725, -0.3067693619117742, 4.432347419615832, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1028_1658"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.1458060792435787, -0.30676936282126366, 3.995284679401517, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1031_1664"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-2.8962195923216414, -0.30676936191177423, 3.803358390685168, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1039_1680"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-3.9005416446401897, -0.3067693637307531, 2.73804095098705, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1042_1686"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-4.008509402818901, -0.3067693637307531, 2.803940990659902, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1047_1696"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.702867083882252, -0.30676936282126366, 1.5271412401086097, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1060_1722"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.706115155552784, -0.3067693628212636, -1.1620507331007714, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1067_1736"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-4.670706134069688, -0.3067693619117742, -2.0044557782448864, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1068_1738"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-4.285576158529606, -0.30676936373075314, -1.977358362167821, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1068_1739"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-4.35937543008218, -0.30619203173805476, -1.859539631684278, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1073_1748"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.207705884312548, -0.30676936282126366, -2.4829764099234337, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1100_1803"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-1.5001666316736708, -0.3061920317380548, -4.615724543412184, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1102_1806"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.1112268022050045, -0.30676936282126366, -4.643498489391208, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1103_1808"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-1.2979380183889686, -0.3067693637307531, -4.549314758088879, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1109_1820"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-0.4911673000802181, -0.30676936282126366, -4.7993104667776825, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1117_1837"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.2298180566549557, -0.3061920317380548, -5.277710990628563, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1118_1839"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (0.3048614130735653, -0.3061920317380548, -5.177464370450341, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1123_1849"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (0.11827014074604092, -0.30619203072356194, -5.305567435981563, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1130_1863"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (3.396899889970922, -0.3061920317380548, -4.426232889969802, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1136_1875"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049855430655954e-7, 0, 0.6554378271102906, 0), (0, 0.6554378867149354, 0, 0), (-0.6554378271102906, 0, -1.1049855430655954e-7, 0), (3.3132264137249545, -0.3061920337670404, -4.102532557961467, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1138_1878"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.558821339274488, -0.30676936282126366, -3.819946262370944, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1138_1879"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.4512085429613495, -0.3061920327525476, -4.048541335701374, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1142_1886"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.259627432490431, -0.30676936282126366, -3.6132289142721894, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1151_1904"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.474953789167184, -0.30676936373075303, -2.7204551427629506, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1152_1907"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.371885155702733, -0.3061920317380548, -2.7010620630578743, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1153_1909"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.465145300188467, -0.306192030723562, -2.5828877971189526, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1157_1916"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.229573863977109, -0.3067693637307531, -1.700895091980443, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1158_1919"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.985409878868332, -0.3061920327525476, -2.042369918465045, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1161_1925"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.901444672609472, -0.3061920317380548, -2.023838619072889, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1165_1933"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.124091290068653, -0.3061920317380548, -1.3000032112210618, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1166_1935"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (5.4255668155138395, -0.3061920327525476, -1.0177145406002075, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1168_1938"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.313290733331356, -0.3067693637307531, -0.44518811413620457, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1169_1940"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (5.437464470636125, -0.3067693619117742, 0.14137772446497934, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1180_1962"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (5.163921493834601, -0.3067693641854979, 1.2399054439918826, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1180_1963"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (4.973596190861555, -0.3061920332597941, 1.250312502782882, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1186_1974"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.069227070475661, -0.3067693628212637, 2.1829234390145547, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1188_1979"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.609374235701587, -0.30619203173805476, 2.451138634958901, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1189_1981"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.679191254640722, -0.3061920317380548, 2.445171042601611, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1190_1982"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.567087406884903, -0.3067693619117742, 2.3812176970206167, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1191_1985"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (4.8973865015892235, -0.30619203072356194, 2.1269377901536917, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1194_1991"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.349979446959522, -0.3061920317380548, 3.3226741030604017, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1201_2005"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (3.6293811792648745, -0.30619203325979405, 4.118158264558852, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1217_2036"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (1.8313151783273403, -0.3067693637307531, 4.803480747434804, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1224_2051"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (0.7353604189340965, -0.3061920327525476, 5.510534592033002, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1226_2054"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (0.6874117853581047, -0.30676936373075303, 5.470554760009303, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1233_2069"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (0.4013537338029376, -0.30619203173805476, 5.253078099410083, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1253_2103"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-3.832495547269679, -0.3061920317380548, 3.7111155711813226, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1254_2104"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-4.335393720216972, -0.3067693637307531, 3.0425802976819956, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1258_2113"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-4.786517049512463, -0.30619203072356194, 2.6761164143068292, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1262_2121"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.997700120377515, -0.3061920317380548, 1.5675154402643816, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1263_2123"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.835548879075025, -0.3061920317380548, 1.8394242003351824, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1265_2127"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-5.034883547486539, -0.30619203275254764, 1.4829694473357133, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1268_2132"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-5.272266298194582, -0.3067693628212636, 0.5475317863602445, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1268_2133"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-5.280190898346875, -0.3061920317380548, -0.11552184971269226, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1277_2150"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-4.81587067160503, -0.30676936282126366, -2.0504074306601283, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1278_2153"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-4.760039807023282, -0.3061920327525476, -1.9908076560883594, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1279_2154"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-4.706871181388552, -0.3067693628212636, -2.1329281779151157, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1282_2161"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-4.475480223630763, -0.30619203173805476, -3.0627787864999516, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1283_2163"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-4.300010252815019, -0.3061920327525476, -3.4786377712482484, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1286_2168"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (-4.183702331344173, -0.30676936418549783, -3.311473342460377, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1286_2169"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-4.321625233353848, -0.3061920327525476, -3.02139766577769, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1288_2173"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (-3.9226424700634435, -0.3061920327525476, -3.36186774138499, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1292_2181"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-3.4717566503762947, -0.30619203173805476, -4.207343368253075, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1299_2194"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-2.549863534517509, -0.30676936373075303, -4.459119769838146, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1303_2202"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-2.1739034947354146, -0.30676936282126355, -4.807085678182145, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1307_2211"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-1.8365071074577137, -0.30619203072356194, -4.908000926734736, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1309_2215"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-1.281259919029008, -0.3061920327525476, -5.0833480640644115, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1312_2221"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-1.0253056301355108, -0.3061920317380548, -5.2980038449376465, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1313_2222"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (-0.9596030053097554, -0.3067693628212636, -5.119036743245621, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1321_2231"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (0.5128842822496789, -0.3061920327525476, -5.769517306923298, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1322_2233"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (0.28035017170356674, -0.3061920327525476, -5.720904044746784, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1326_2239"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (0.746913857232803, -0.30676936191177423, -5.651884719971571, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1336_2249"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.1457322546492437, -0.30676936282126366, -5.373405715953707, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1344_2253"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (2.586953801881546, -0.30676936191177423, -5.127530262116347, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1347_2259"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.7226837101977526, -0.30676936282126366, -5.057628128133317, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1362_2285"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (4.268381451631687, -0.3061920317380548, -4.12701676257417, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1373_2306"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (5.245582574943847, -0.30676936282126366, -2.951817247472306, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1379_2319"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (5.3230354306349295, -0.306192033259794, -2.379676036395521, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1382_2324"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.3512225093781085, -0.3067693637307531, -2.170348093002782, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1388_2331"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (5.67057175543418, -0.30619203173805476, -0.6363614774541603, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1397_2343"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.757109783720996, -0.30619203173805476, 0.7290208652407303, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1398_2344"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.792435879374586, -0.30676936282126366, 0.599316349495054, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1399_2347"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.672698639464405, -0.3061920317380548, 1.0860355451494828, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1406_2360"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (5.293049096132421, -0.30619203173805476, 1.8748704396887084, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1414_2376"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (5.189846467314487, -0.3061920327525476, 2.3573420965285234, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1419_2385"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (4.836831230157528, -0.3067693637307531, 3.5273851185145526, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1419_2386"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.723598813194505, -0.30619203275254764, 3.5509126380687683, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1429_2405"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.062969393186349, -0.30676936373075303, 4.037301328870961, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1430_2407"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (4.273913139964185, -0.30676936282126366, 3.8113679199105515, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1439_2425"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (3.3086013267152246, -0.30676936191177423, 4.763439109679309, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1440_2427"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (2.9981589744203037, -0.3067693619117742, 5.055771568175403, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1445_2437"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (3.0560388037215103, -0.30676936282126366, 4.723271968830229, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1445_2438"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.557768534255054, -0.3061920317380548, 5.220201845446267, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1450_2448"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (2.2349597447497898, -0.3061920327525476, 5.662359830102437, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1451_2449"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.0989114231393518, -0.3067693637307531, 5.571567085478017, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1453_2454"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.130068492073287, -0.3061920327525476, 5.615828056693647, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1455_2458"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (1.7274594767479143, -0.30619203072356194, 5.569705839393804, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1467_2479"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (0.7748317831141999, -0.3061920327525476, 5.637431355676168, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1503_2490"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (-5.365411620472828, -0.30676936282126366, 1.6655886678582437, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1532_2510"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (-4.189555121284258, -0.3061920327525476, -3.7497648044818916, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1539_2517"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (-3.6421612312681746, -0.30676936191177423, -4.318392583969985, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1551_2524"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (-2.9394794469558283, -0.306192033259794, -4.833521585065781, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1615_2537"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.973490380424729, -0.3061920327525476, -3.77406309091988, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1616_2538"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (5.020830769311662, -0.30676936191177423, -3.7630007001198873, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1623_2544"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (5.358015389109693, -0.30676936282126366, -3.095099899303317, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1661_2564"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (5.894419521636114, -0.3067693641854978, 2.2528287442581485, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1664_2569"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (6.0213423194824784, -0.3067693637307531, 2.5425665169062763, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1667_2575"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049861825540576e-7, 0, 0.6554381847381593, 0), (0, 0.6554382443428041, 0, 0), (-0.6554381847381593, 0, -1.1049861825540576e-7, 0), (5.689698548089737, -0.30676936191177423, 2.7359245804510977, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1668_2578"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (5.395971345085372, -0.3061920327525476, 2.83145324742851, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1673_2588"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049857562284161e-7, 0, 0.6554379463195802, 0), (0, 0.6554379463195802, 0, 0), (-0.6554379463195802, 0, -1.1049857562284161e-7, 0), (5.355913686207624, -0.30619203325979394, 3.077501268785537, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1680_2597"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (4.73634610110355, -0.3061920327525476, 4.12225114937734, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1681_2598"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (4.679290241651315, -0.3067693637307531, 4.005788925382802, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1687_2606"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049856851741426e-7, 0, 0.6554378867149354, 0), (0, 0.6554379463195802, 0, 0), (-0.6554378867149354, 0, -1.1049856851741426e-7, 0), (4.076321315492108, -0.306192033259794, 4.695552654705553, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1694_2619"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.0093030876443576, -0.3067693637307531, 5.574700668546865, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1696_2623"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (3.063142771177072, -0.3067693637307531, 5.62071507284374, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1703_2638"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049860404455104e-7, 0, 0.6554381251335145, 0), (0, 0.6554381251335145, 0, 0), (-0.6554381251335145, 0, -1.1049860404455104e-7, 0), (2.7068422065496707, -0.3061920317380548, 5.6587956622034685, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1704_2639"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.4735149565737897, -0.3067693628212636, 5.7760103491921235, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1705_2641"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (2.110671538452452, -0.3067693628212636, 5.811113956369859, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Dense_1705_2642"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (-1.1049858983369633e-7, 0, 0.655438005924225, 0), (0, 0.655438005924225, 0, 0), (-0.655438005924225, 0, -1.1049858983369633e-7, 0), (2.314611601013412, -0.3061920327525476, 5.672637768149945, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1709_2649"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249291364134485e-8, 0, 0.655438005924225, 0), (0, 0.6554381251335145, 0, 0), (-0.655438005924225, 0, 5.5249291364134485e-8, 0), (1.7857472125094584, -0.30676936282126366, 5.921695926584702, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+
+                    over "Grass_B_Low_Small_1923_2662"
+                    {
+                        matrix4d xformOp:transform:groundPlacement = ( (5.5249287811420806e-8, 0, 0.6554379463195802, 0), (0, 0.655438005924225, 0, 0), (-0.6554379463195802, 0, 5.5249287811420806e-8, 0), (2.7607663574158288, -0.3067693637307531, 6.095831420928493, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform:groundPlacement"]
+                    }
+                }
+            }
+        }
+    }
+
+    over "LargeEarth"
+    {
+        texCoord2f[] primvars:st0 = [(-16, -16), (-15.2, -16), (-14.4, -16), (-13.6, -16), (-12.8, -16), (-12, -16), (-11.2, -16), (-10.4, -16), (-9.6, -16), (-8.8, -16), (-8, -16), (-7.2, -16), (-6.4, -16), (-5.6, -16), (-4.8, -16), (-4, -16), (-3.2, -16), (-2.4, -16), (-1.6, -16), (-0.8, -16), (0, -16), (0.8, -16), (1.6, -16), (2.4, -16), (3.2, -16), (4, -16), (4.8, -16), (5.6, -16), (6.4, -16), (7.2, -16), (8, -16), (8.8, -16), (9.6, -16), (10.4, -16), (11.2, -16), (12, -16), (12.8, -16), (13.6, -16), (14.4, -16), (15.2, -16), (16, -16), (-16, -15.2), (-15.2, -15.2), (-14.4, -15.2), (-13.6, -15.2), (-12.8, -15.2), (-12, -15.2), (-11.2, -15.2), (-10.4, -15.2), (-9.6, -15.2), (-8.8, -15.2), (-8, -15.2), (-7.2, -15.2), (-6.4, -15.2), (-5.6, -15.2), (-4.8, -15.2), (-4, -15.2), (-3.2, -15.2), (-2.4, -15.2), (-1.6, -15.2), (-0.8, -15.2), (0, -15.2), (0.8, -15.2), (1.6, -15.2), (2.4, -15.2), (3.2, -15.2), (4, -15.2), (4.8, -15.2), (5.6, -15.2), (6.4, -15.2), (7.2, -15.2), (8, -15.2), (8.8, -15.2), (9.6, -15.2), (10.4, -15.2), (11.2, -15.2), (12, -15.2), (12.8, -15.2), (13.6, -15.2), (14.4, -15.2), (15.2, -15.2), (16, -15.2), (-16, -14.4), (-15.2, -14.4), (-14.4, -14.4), (-13.6, -14.4), (-12.8, -14.4), (-12, -14.4), (-11.2, -14.4), (-10.4, -14.4), (-9.6, -14.4), (-8.8, -14.4), (-8, -14.4), (-7.2, -14.4), (-6.4, -14.4), (-5.6, -14.4), (-4.8, -14.4), (-4, -14.4), (-3.2, -14.4), (-2.4, -14.4), (-1.6, -14.4), (-0.8, -14.4), (0, -14.4), (0.8, -14.4), (1.6, -14.4), (2.4, -14.4), (3.2, -14.4), (4, -14.4), (4.8, -14.4), (5.6, -14.4), (6.4, -14.4), (7.2, -14.4), (8, -14.4), (8.8, -14.4), (9.6, -14.4), (10.4, -14.4), (11.2, -14.4), (12, -14.4), (12.8, -14.4), (13.6, -14.4), (14.4, -14.4), (15.2, -14.4), (16, -14.4), (-16, -13.6), (-15.2, -13.6), (-14.4, -13.6), (-13.6, -13.6), (-12.8, -13.6), (-12, -13.6), (-11.2, -13.6), (-10.4, -13.6), (-9.6, -13.6), (-8.8, -13.6), (-8, -13.6), (-7.2, -13.6), (-6.4, -13.6), (-5.6, -13.6), (-4.8, -13.6), (-4, -13.6), (-3.2, -13.6), (-2.4, -13.6), (-1.6, -13.6), (-0.8, -13.6), (0, -13.6), (0.8, -13.6), (1.6, -13.6), (2.4, -13.6), (3.2, -13.6), (4, -13.6), (4.8, -13.6), (5.6, -13.6), (6.4, -13.6), (7.2, -13.6), (8, -13.6), (8.8, -13.6), (9.6, -13.6), (10.4, -13.6), (11.2, -13.6), (12, -13.6), (12.8, -13.6), (13.6, -13.6), (14.4, -13.6), (15.2, -13.6), (16, -13.6), (-16, -12.8), (-15.2, -12.8), (-14.4, -12.8), (-13.6, -12.8), (-12.8, -12.8), (-12, -12.8), (-11.2, -12.8), (-10.4, -12.8), (-9.6, -12.8), (-8.8, -12.8), (-8, -12.8), (-7.2, -12.8), (-6.4, -12.8), (-5.6, -12.8), (-4.8, -12.8), (-4, -12.8), (-3.2, -12.8), (-2.4, -12.8), (-1.6, -12.8), (-0.8, -12.8), (0, -12.8), (0.8, -12.8), (1.6, -12.8), (2.4, -12.8), (3.2, -12.8), (4, -12.8), (4.8, -12.8), (5.6, -12.8), (6.4, -12.8), (7.2, -12.8), (8, -12.8), (8.8, -12.8), (9.6, -12.8), (10.4, -12.8), (11.2, -12.8), (12, -12.8), (12.8, -12.8), (13.6, -12.8), (14.4, -12.8), (15.2, -12.8), (16, -12.8), (-16, -12), (-15.2, -12), (-14.4, -12), (-13.6, -12), (-12.8, -12), (-12, -12), (-11.2, -12), (-10.4, -12), (-9.6, -12), (-8.8, -12), (-8, -12), (-7.2, -12), (-6.4, -12), (-5.6, -12), (-4.8, -12), (-4, -12), (-3.2, -12), (-2.4, -12), (-1.6, -12), (-0.8, -12), (0, -12), (0.8, -12), (1.6, -12), (2.4, -12), (3.2, -12), (4, -12), (4.8, -12), (5.6, -12), (6.4, -12), (7.2, -12), (8, -12), (8.8, -12), (9.6, -12), (10.4, -12), (11.2, -12), (12, -12), (12.8, -12), (13.6, -12), (14.4, -12), (15.2, -12), (16, -12), (-16, -11.2), (-15.2, -11.2), (-14.4, -11.2), (-13.6, -11.2), (-12.8, -11.2), (-12, -11.2), (-11.2, -11.2), (-10.4, -11.2), (-9.6, -11.2), (-8.8, -11.2), (-8, -11.2), (-7.2, -11.2), (-6.4, -11.2), (-5.6, -11.2), (-4.8, -11.2), (-4, -11.2), (-3.2, -11.2), (-2.4, -11.2), (-1.6, -11.2), (-0.8, -11.2), (0, -11.2), (0.8, -11.2), (1.6, -11.2), (2.4, -11.2), (3.2, -11.2), (4, -11.2), (4.8, -11.2), (5.6, -11.2), (6.4, -11.2), (7.2, -11.2), (8, -11.2), (8.8, -11.2), (9.6, -11.2), (10.4, -11.2), (11.2, -11.2), (12, -11.2), (12.8, -11.2), (13.6, -11.2), (14.4, -11.2), (15.2, -11.2), (16, -11.2), (-16, -10.4), (-15.2, -10.4), (-14.4, -10.4), (-13.6, -10.4), (-12.8, -10.4), (-12, -10.4), (-11.2, -10.4), (-10.4, -10.4), (-9.6, -10.4), (-8.8, -10.4), (-8, -10.4), (-7.2, -10.4), (-6.4, -10.4), (-5.6, -10.4), (-4.8, -10.4), (-4, -10.4), (-3.2, -10.4), (-2.4, -10.4), (-1.6, -10.4), (-0.8, -10.4), (0, -10.4), (0.8, -10.4), (1.6, -10.4), (2.4, -10.4), (3.2, -10.4), (4, -10.4), (4.8, -10.4), (5.6, -10.4), (6.4, -10.4), (7.2, -10.4), (8, -10.4), (8.8, -10.4), (9.6, -10.4), (10.4, -10.4), (11.2, -10.4), (12, -10.4), (12.8, -10.4), (13.6, -10.4), (14.4, -10.4), (15.2, -10.4), (16, -10.4), (-16, -9.6), (-15.2, -9.6), (-14.4, -9.6), (-13.6, -9.6), (-12.8, -9.6), (-12, -9.6), (-11.2, -9.6), (-10.4, -9.6), (-9.6, -9.6), (-8.8, -9.6), (-8, -9.6), (-7.2, -9.6), (-6.4, -9.6), (-5.6, -9.6), (-4.8, -9.6), (-4, -9.6), (-3.2, -9.6), (-2.4, -9.6), (-1.6, -9.6), (-0.8, -9.6), (0, -9.6), (0.8, -9.6), (1.6, -9.6), (2.4, -9.6), (3.2, -9.6), (4, -9.6), (4.8, -9.6), (5.6, -9.6), (6.4, -9.6), (7.2, -9.6), (8, -9.6), (8.8, -9.6), (9.6, -9.6), (10.4, -9.6), (11.2, -9.6), (12, -9.6), (12.8, -9.6), (13.6, -9.6), (14.4, -9.6), (15.2, -9.6), (16, -9.6), (-16, -8.8), (-15.2, -8.8), (-14.4, -8.8), (-13.6, -8.8), (-12.8, -8.8), (-12, -8.8), (-11.2, -8.8), (-10.4, -8.8), (-9.6, -8.8), (-8.8, -8.8), (-8, -8.8), (-7.2, -8.8), (-6.4, -8.8), (-5.6, -8.8), (-4.8, -8.8), (-4, -8.8), (-3.2, -8.8), (-2.4, -8.8), (-1.6, -8.8), (-0.8, -8.8), (0, -8.8), (0.8, -8.8), (1.6, -8.8), (2.4, -8.8), (3.2, -8.8), (4, -8.8), (4.8, -8.8), (5.6, -8.8), (6.4, -8.8), (7.2, -8.8), (8, -8.8), (8.8, -8.8), (9.6, -8.8), (10.4, -8.8), (11.2, -8.8), (12, -8.8), (12.8, -8.8), (13.6, -8.8), (14.4, -8.8), (15.2, -8.8), (16, -8.8), (-16, -8), (-15.2, -8), (-14.4, -8), (-13.6, -8), (-12.8, -8), (-12, -8), (-11.2, -8), (-10.4, -8), (-9.6, -8), (-8.8, -8), (-8, -8), (-7.2, -8), (-6.4, -8), (-5.6, -8), (-4.8, -8), (-4, -8), (-3.2, -8), (-2.4, -8), (-1.6, -8), (-0.8, -8), (0, -8), (0.8, -8), (1.6, -8), (2.4, -8), (3.2, -8), (4, -8), (4.8, -8), (5.6, -8), (6.4, -8), (7.2, -8), (8, -8), (8.8, -8), (9.6, -8), (10.4, -8), (11.2, -8), (12, -8), (12.8, -8), (13.6, -8), (14.4, -8), (15.2, -8), (16, -8), (-16, -7.2), (-15.2, -7.2), (-14.4, -7.2), (-13.6, -7.2), (-12.8, -7.2), (-12, -7.2), (-11.2, -7.2), (-10.4, -7.2), (-9.6, -7.2), (-8.8, -7.2), (-8, -7.2), (-7.2, -7.2), (-6.4, -7.2), (-5.6, -7.2), (-4.8, -7.2), (-4, -7.2), (-3.2, -7.2), (-2.4, -7.2), (-1.6, -7.2), (-0.8, -7.2), (0, -7.2), (0.8, -7.2), (1.6, -7.2), (2.4, -7.2), (3.2, -7.2), (4, -7.2), (4.8, -7.2), (5.6, -7.2), (6.4, -7.2), (7.2, -7.2), (8, -7.2), (8.8, -7.2), (9.6, -7.2), (10.4, -7.2), (11.2, -7.2), (12, -7.2), (12.8, -7.2), (13.6, -7.2), (14.4, -7.2), (15.2, -7.2), (16, -7.2), (-16, -6.4), (-15.2, -6.4), (-14.4, -6.4), (-13.6, -6.4), (-12.8, -6.4), (-12, -6.4), (-11.2, -6.4), (-10.4, -6.4), (-9.6, -6.4), (-8.8, -6.4), (-8, -6.4), (-7.2, -6.4), (-6.4, -6.4), (-5.6, -6.4), (-4.8, -6.4), (-4, -6.4), (-3.2, -6.4), (-2.4, -6.4), (-1.6, -6.4), (-0.8, -6.4), (0, -6.4), (0.8, -6.4), (1.6, -6.4), (2.4, -6.4), (3.2, -6.4), (4, -6.4), (4.8, -6.4), (5.6, -6.4), (6.4, -6.4), (7.2, -6.4), (8, -6.4), (8.8, -6.4), (9.6, -6.4), (10.4, -6.4), (11.2, -6.4), (12, -6.4), (12.8, -6.4), (13.6, -6.4), (14.4, -6.4), (15.2, -6.4), (16, -6.4), (-16, -5.6), (-15.2, -5.6), (-14.4, -5.6), (-13.6, -5.6), (-12.8, -5.6), (-12, -5.6), (-11.2, -5.6), (-10.4, -5.6), (-9.6, -5.6), (-8.8, -5.6), (-8, -5.6), (-7.2, -5.6), (-6.4, -5.6), (-5.6, -5.6), (-4.8, -5.6), (-4, -5.6), (-3.2, -5.6), (-2.4, -5.6), (-1.6, -5.6), (-0.8, -5.6), (0, -5.6), (0.8, -5.6), (1.6, -5.6), (2.4, -5.6), (3.2, -5.6), (4, -5.6), (4.8, -5.6), (5.6, -5.6), (6.4, -5.6), (7.2, -5.6), (8, -5.6), (8.8, -5.6), (9.6, -5.6), (10.4, -5.6), (11.2, -5.6), (12, -5.6), (12.8, -5.6), (13.6, -5.6), (14.4, -5.6), (15.2, -5.6), (16, -5.6), (-16, -4.8), (-15.2, -4.8), (-14.4, -4.8), (-13.6, -4.8), (-12.8, -4.8), (-12, -4.8), (-11.2, -4.8), (-10.4, -4.8), (-9.6, -4.8), (-8.8, -4.8), (-8, -4.8), (-7.2, -4.8), (-6.4, -4.8), (-5.6, -4.8), (-4.8, -4.8), (-4, -4.8), (-3.2, -4.8), (-2.4, -4.8), (-1.6, -4.8), (-0.8, -4.8), (0, -4.8), (0.8, -4.8), (1.6, -4.8), (2.4, -4.8), (3.2, -4.8), (4, -4.8), (4.8, -4.8), (5.6, -4.8), (6.4, -4.8), (7.2, -4.8), (8, -4.8), (8.8, -4.8), (9.6, -4.8), (10.4, -4.8), (11.2, -4.8), (12, -4.8), (12.8, -4.8), (13.6, -4.8), (14.4, -4.8), (15.2, -4.8), (16, -4.8), (-16, -4), (-15.2, -4), (-14.4, -4), (-13.6, -4), (-12.8, -4), (-12, -4), (-11.2, -4), (-10.4, -4), (-9.6, -4), (-8.8, -4), (-8, -4), (-7.2, -4), (-6.4, -4), (-5.6, -4), (-4.8, -4), (-4, -4), (-3.2, -4), (-2.4, -4), (-1.6, -4), (-0.8, -4), (0, -4), (0.8, -4), (1.6, -4), (2.4, -4), (3.2, -4), (4, -4), (4.8, -4), (5.6, -4), (6.4, -4), (7.2, -4), (8, -4), (8.8, -4), (9.6, -4), (10.4, -4), (11.2, -4), (12, -4), (12.8, -4), (13.6, -4), (14.4, -4), (15.2, -4), (16, -4), (-16, -3.2), (-15.2, -3.2), (-14.4, -3.2), (-13.6, -3.2), (-12.8, -3.2), (-12, -3.2), (-11.2, -3.2), (-10.4, -3.2), (-9.6, -3.2), (-8.8, -3.2), (-8, -3.2), (-7.2, -3.2), (-6.4, -3.2), (-5.6, -3.2), (-4.8, -3.2), (-4, -3.2), (-3.2, -3.2), (-2.4, -3.2), (-1.6, -3.2), (-0.8, -3.2), (0, -3.2), (0.8, -3.2), (1.6, -3.2), (2.4, -3.2), (3.2, -3.2), (4, -3.2), (4.8, -3.2), (5.6, -3.2), (6.4, -3.2), (7.2, -3.2), (8, -3.2), (8.8, -3.2), (9.6, -3.2), (10.4, -3.2), (11.2, -3.2), (12, -3.2), (12.8, -3.2), (13.6, -3.2), (14.4, -3.2), (15.2, -3.2), (16, -3.2), (-16, -2.4), (-15.2, -2.4), (-14.4, -2.4), (-13.6, -2.4), (-12.8, -2.4), (-12, -2.4), (-11.2, -2.4), (-10.4, -2.4), (-9.6, -2.4), (-8.8, -2.4), (-8, -2.4), (-7.2, -2.4), (-6.4, -2.4), (-5.6, -2.4), (-4.8, -2.4), (-4, -2.4), (-3.2, -2.4), (-2.4, -2.4), (-1.6, -2.4), (-0.8, -2.4), (0, -2.4), (0.8, -2.4), (1.6, -2.4), (2.4, -2.4), (3.2, -2.4), (4, -2.4), (4.8, -2.4), (5.6, -2.4), (6.4, -2.4), (7.2, -2.4), (8, -2.4), (8.8, -2.4), (9.6, -2.4), (10.4, -2.4), (11.2, -2.4), (12, -2.4), (12.8, -2.4), (13.6, -2.4), (14.4, -2.4), (15.2, -2.4), (16, -2.4), (-16, -1.6), (-15.2, -1.6), (-14.4, -1.6), (-13.6, -1.6), (-12.8, -1.6), (-12, -1.6), (-11.2, -1.6), (-10.4, -1.6), (-9.6, -1.6), (-8.8, -1.6), (-8, -1.6), (-7.2, -1.6), (-6.4, -1.6), (-5.6, -1.6), (-4.8, -1.6), (-4, -1.6), (-3.2, -1.6), (-2.4, -1.6), (-1.6, -1.6), (-0.8, -1.6), (0, -1.6), (0.8, -1.6), (1.6, -1.6), (2.4, -1.6), (3.2, -1.6), (4, -1.6), (4.8, -1.6), (5.6, -1.6), (6.4, -1.6), (7.2, -1.6), (8, -1.6), (8.8, -1.6), (9.6, -1.6), (10.4, -1.6), (11.2, -1.6), (12, -1.6), (12.8, -1.6), (13.6, -1.6), (14.4, -1.6), (15.2, -1.6), (16, -1.6), (-16, -0.8), (-15.2, -0.8), (-14.4, -0.8), (-13.6, -0.8), (-12.8, -0.8), (-12, -0.8), (-11.2, -0.8), (-10.4, -0.8), (-9.6, -0.8), (-8.8, -0.8), (-8, -0.8), (-7.2, -0.8), (-6.4, -0.8), (-5.6, -0.8), (-4.8, -0.8), (-4, -0.8), (-3.2, -0.8), (-2.4, -0.8), (-1.6, -0.8), (-0.8, -0.8), (0, -0.8), (0.8, -0.8), (1.6, -0.8), (2.4, -0.8), (3.2, -0.8), (4, -0.8), (4.8, -0.8), (5.6, -0.8), (6.4, -0.8), (7.2, -0.8), (8, -0.8), (8.8, -0.8), (9.6, -0.8), (10.4, -0.8), (11.2, -0.8), (12, -0.8), (12.8, -0.8), (13.6, -0.8), (14.4, -0.8), (15.2, -0.8), (16, -0.8), (-16, 0), (-15.2, 0), (-14.4, 0), (-13.6, 0), (-12.8, 0), (-12, 0), (-11.2, 0), (-10.4, 0), (-9.6, 0), (-8.8, 0), (-8, 0), (-7.2, 0), (-6.4, 0), (-5.6, 0), (-4.8, 0), (-4, 0), (-3.2, 0), (-2.4, 0), (-1.6, 0), (-0.8, 0), (0, 0), (0.8, 0), (1.6, 0), (2.4, 0), (3.2, 0), (4, 0), (4.8, 0), (5.6, 0), (6.4, 0), (7.2, 0), (8, 0), (8.8, 0), (9.6, 0), (10.4, 0), (11.2, 0), (12, 0), (12.8, 0), (13.6, 0), (14.4, 0), (15.2, 0), (16, 0), (-16, 0.8), (-15.2, 0.8), (-14.4, 0.8), (-13.6, 0.8), (-12.8, 0.8), (-12, 0.8), (-11.2, 0.8), (-10.4, 0.8), (-9.6, 0.8), (-8.8, 0.8), (-8, 0.8), (-7.2, 0.8), (-6.4, 0.8), (-5.6, 0.8), (-4.8, 0.8), (-4, 0.8), (-3.2, 0.8), (-2.4, 0.8), (-1.6, 0.8), (-0.8, 0.8), (0, 0.8), (0.8, 0.8), (1.6, 0.8), (2.4, 0.8), (3.2, 0.8), (4, 0.8), (4.8, 0.8), (5.6, 0.8), (6.4, 0.8), (7.2, 0.8), (8, 0.8), (8.8, 0.8), (9.6, 0.8), (10.4, 0.8), (11.2, 0.8), (12, 0.8), (12.8, 0.8), (13.6, 0.8), (14.4, 0.8), (15.2, 0.8), (16, 0.8), (-16, 1.6), (-15.2, 1.6), (-14.4, 1.6), (-13.6, 1.6), (-12.8, 1.6), (-12, 1.6), (-11.2, 1.6), (-10.4, 1.6), (-9.6, 1.6), (-8.8, 1.6), (-8, 1.6), (-7.2, 1.6), (-6.4, 1.6), (-5.6, 1.6), (-4.8, 1.6), (-4, 1.6), (-3.2, 1.6), (-2.4, 1.6), (-1.6, 1.6), (-0.8, 1.6), (0, 1.6), (0.8, 1.6), (1.6, 1.6), (2.4, 1.6), (3.2, 1.6), (4, 1.6), (4.8, 1.6), (5.6, 1.6), (6.4, 1.6), (7.2, 1.6), (8, 1.6), (8.8, 1.6), (9.6, 1.6), (10.4, 1.6), (11.2, 1.6), (12, 1.6), (12.8, 1.6), (13.6, 1.6), (14.4, 1.6), (15.2, 1.6), (16, 1.6), (-16, 2.4), (-15.2, 2.4), (-14.4, 2.4), (-13.6, 2.4), (-12.8, 2.4), (-12, 2.4), (-11.2, 2.4), (-10.4, 2.4), (-9.6, 2.4), (-8.8, 2.4), (-8, 2.4), (-7.2, 2.4), (-6.4, 2.4), (-5.6, 2.4), (-4.8, 2.4), (-4, 2.4), (-3.2, 2.4), (-2.4, 2.4), (-1.6, 2.4), (-0.8, 2.4), (0, 2.4), (0.8, 2.4), (1.6, 2.4), (2.4, 2.4), (3.2, 2.4), (4, 2.4), (4.8, 2.4), (5.6, 2.4), (6.4, 2.4), (7.2, 2.4), (8, 2.4), (8.8, 2.4), (9.6, 2.4), (10.4, 2.4), (11.2, 2.4), (12, 2.4), (12.8, 2.4), (13.6, 2.4), (14.4, 2.4), (15.2, 2.4), (16, 2.4), (-16, 3.2), (-15.2, 3.2), (-14.4, 3.2), (-13.6, 3.2), (-12.8, 3.2), (-12, 3.2), (-11.2, 3.2), (-10.4, 3.2), (-9.6, 3.2), (-8.8, 3.2), (-8, 3.2), (-7.2, 3.2), (-6.4, 3.2), (-5.6, 3.2), (-4.8, 3.2), (-4, 3.2), (-3.2, 3.2), (-2.4, 3.2), (-1.6, 3.2), (-0.8, 3.2), (0, 3.2), (0.8, 3.2), (1.6, 3.2), (2.4, 3.2), (3.2, 3.2), (4, 3.2), (4.8, 3.2), (5.6, 3.2), (6.4, 3.2), (7.2, 3.2), (8, 3.2), (8.8, 3.2), (9.6, 3.2), (10.4, 3.2), (11.2, 3.2), (12, 3.2), (12.8, 3.2), (13.6, 3.2), (14.4, 3.2), (15.2, 3.2), (16, 3.2), (-16, 4), (-15.2, 4), (-14.4, 4), (-13.6, 4), (-12.8, 4), (-12, 4), (-11.2, 4), (-10.4, 4), (-9.6, 4), (-8.8, 4), (-8, 4), (-7.2, 4), (-6.4, 4), (-5.6, 4), (-4.8, 4), (-4, 4), (-3.2, 4), (-2.4, 4), (-1.6, 4), (-0.8, 4), (0, 4), (0.8, 4), (1.6, 4), (2.4, 4), (3.2, 4), (4, 4), (4.8, 4), (5.6, 4), (6.4, 4), (7.2, 4), (8, 4), (8.8, 4), (9.6, 4), (10.4, 4), (11.2, 4), (12, 4), (12.8, 4), (13.6, 4), (14.4, 4), (15.2, 4), (16, 4), (-16, 4.8), (-15.2, 4.8), (-14.4, 4.8), (-13.6, 4.8), (-12.8, 4.8), (-12, 4.8), (-11.2, 4.8), (-10.4, 4.8), (-9.6, 4.8), (-8.8, 4.8), (-8, 4.8), (-7.2, 4.8), (-6.4, 4.8), (-5.6, 4.8), (-4.8, 4.8), (-4, 4.8), (-3.2, 4.8), (-2.4, 4.8), (-1.6, 4.8), (-0.8, 4.8), (0, 4.8), (0.8, 4.8), (1.6, 4.8), (2.4, 4.8), (3.2, 4.8), (4, 4.8), (4.8, 4.8), (5.6, 4.8), (6.4, 4.8), (7.2, 4.8), (8, 4.8), (8.8, 4.8), (9.6, 4.8), (10.4, 4.8), (11.2, 4.8), (12, 4.8), (12.8, 4.8), (13.6, 4.8), (14.4, 4.8), (15.2, 4.8), (16, 4.8), (-16, 5.6), (-15.2, 5.6), (-14.4, 5.6), (-13.6, 5.6), (-12.8, 5.6), (-12, 5.6), (-11.2, 5.6), (-10.4, 5.6), (-9.6, 5.6), (-8.8, 5.6), (-8, 5.6), (-7.2, 5.6), (-6.4, 5.6), (-5.6, 5.6), (-4.8, 5.6), (-4, 5.6), (-3.2, 5.6), (-2.4, 5.6), (-1.6, 5.6), (-0.8, 5.6), (0, 5.6), (0.8, 5.6), (1.6, 5.6), (2.4, 5.6), (3.2, 5.6), (4, 5.6), (4.8, 5.6), (5.6, 5.6), (6.4, 5.6), (7.2, 5.6), (8, 5.6), (8.8, 5.6), (9.6, 5.6), (10.4, 5.6), (11.2, 5.6), (12, 5.6), (12.8, 5.6), (13.6, 5.6), (14.4, 5.6), (15.2, 5.6), (16, 5.6), (-16, 6.4), (-15.2, 6.4), (-14.4, 6.4), (-13.6, 6.4), (-12.8, 6.4), (-12, 6.4), (-11.2, 6.4), (-10.4, 6.4), (-9.6, 6.4), (-8.8, 6.4), (-8, 6.4), (-7.2, 6.4), (-6.4, 6.4), (-5.6, 6.4), (-4.8, 6.4), (-4, 6.4), (-3.2, 6.4), (-2.4, 6.4), (-1.6, 6.4), (-0.8, 6.4), (0, 6.4), (0.8, 6.4), (1.6, 6.4), (2.4, 6.4), (3.2, 6.4), (4, 6.4), (4.8, 6.4), (5.6, 6.4), (6.4, 6.4), (7.2, 6.4), (8, 6.4), (8.8, 6.4), (9.6, 6.4), (10.4, 6.4), (11.2, 6.4), (12, 6.4), (12.8, 6.4), (13.6, 6.4), (14.4, 6.4), (15.2, 6.4), (16, 6.4), (-16, 7.2), (-15.2, 7.2), (-14.4, 7.2), (-13.6, 7.2), (-12.8, 7.2), (-12, 7.2), (-11.2, 7.2), (-10.4, 7.2), (-9.6, 7.2), (-8.8, 7.2), (-8, 7.2), (-7.2, 7.2), (-6.4, 7.2), (-5.6, 7.2), (-4.8, 7.2), (-4, 7.2), (-3.2, 7.2), (-2.4, 7.2), (-1.6, 7.2), (-0.8, 7.2), (0, 7.2), (0.8, 7.2), (1.6, 7.2), (2.4, 7.2), (3.2, 7.2), (4, 7.2), (4.8, 7.2), (5.6, 7.2), (6.4, 7.2), (7.2, 7.2), (8, 7.2), (8.8, 7.2), (9.6, 7.2), (10.4, 7.2), (11.2, 7.2), (12, 7.2), (12.8, 7.2), (13.6, 7.2), (14.4, 7.2), (15.2, 7.2), (16, 7.2), (-16, 8), (-15.2, 8), (-14.4, 8), (-13.6, 8), (-12.8, 8), (-12, 8), (-11.2, 8), (-10.4, 8), (-9.6, 8), (-8.8, 8), (-8, 8), (-7.2, 8), (-6.4, 8), (-5.6, 8), (-4.8, 8), (-4, 8), (-3.2, 8), (-2.4, 8), (-1.6, 8), (-0.8, 8), (0, 8), (0.8, 8), (1.6, 8), (2.4, 8), (3.2, 8), (4, 8), (4.8, 8), (5.6, 8), (6.4, 8), (7.2, 8), (8, 8), (8.8, 8), (9.6, 8), (10.4, 8), (11.2, 8), (12, 8), (12.8, 8), (13.6, 8), (14.4, 8), (15.2, 8), (16, 8), (-16, 8.8), (-15.2, 8.8), (-14.4, 8.8), (-13.6, 8.8), (-12.8, 8.8), (-12, 8.8), (-11.2, 8.8), (-10.4, 8.8), (-9.6, 8.8), (-8.8, 8.8), (-8, 8.8), (-7.2, 8.8), (-6.4, 8.8), (-5.6, 8.8), (-4.8, 8.8), (-4, 8.8), (-3.2, 8.8), (-2.4, 8.8), (-1.6, 8.8), (-0.8, 8.8), (0, 8.8), (0.8, 8.8), (1.6, 8.8), (2.4, 8.8), (3.2, 8.8), (4, 8.8), (4.8, 8.8), (5.6, 8.8), (6.4, 8.8), (7.2, 8.8), (8, 8.8), (8.8, 8.8), (9.6, 8.8), (10.4, 8.8), (11.2, 8.8), (12, 8.8), (12.8, 8.8), (13.6, 8.8), (14.4, 8.8), (15.2, 8.8), (16, 8.8), (-16, 9.6), (-15.2, 9.6), (-14.4, 9.6), (-13.6, 9.6), (-12.8, 9.6), (-12, 9.6), (-11.2, 9.6), (-10.4, 9.6), (-9.6, 9.6), (-8.8, 9.6), (-8, 9.6), (-7.2, 9.6), (-6.4, 9.6), (-5.6, 9.6), (-4.8, 9.6), (-4, 9.6), (-3.2, 9.6), (-2.4, 9.6), (-1.6, 9.6), (-0.8, 9.6), (0, 9.6), (0.8, 9.6), (1.6, 9.6), (2.4, 9.6), (3.2, 9.6), (4, 9.6), (4.8, 9.6), (5.6, 9.6), (6.4, 9.6), (7.2, 9.6), (8, 9.6), (8.8, 9.6), (9.6, 9.6), (10.4, 9.6), (11.2, 9.6), (12, 9.6), (12.8, 9.6), (13.6, 9.6), (14.4, 9.6), (15.2, 9.6), (16, 9.6), (-16, 10.4), (-15.2, 10.4), (-14.4, 10.4), (-13.6, 10.4), (-12.8, 10.4), (-12, 10.4), (-11.2, 10.4), (-10.4, 10.4), (-9.6, 10.4), (-8.8, 10.4), (-8, 10.4), (-7.2, 10.4), (-6.4, 10.4), (-5.6, 10.4), (-4.8, 10.4), (-4, 10.4), (-3.2, 10.4), (-2.4, 10.4), (-1.6, 10.4), (-0.8, 10.4), (0, 10.4), (0.8, 10.4), (1.6, 10.4), (2.4, 10.4), (3.2, 10.4), (4, 10.4), (4.8, 10.4), (5.6, 10.4), (6.4, 10.4), (7.2, 10.4), (8, 10.4), (8.8, 10.4), (9.6, 10.4), (10.4, 10.4), (11.2, 10.4), (12, 10.4), (12.8, 10.4), (13.6, 10.4), (14.4, 10.4), (15.2, 10.4), (16, 10.4), (-16, 11.2), (-15.2, 11.2), (-14.4, 11.2), (-13.6, 11.2), (-12.8, 11.2), (-12, 11.2), (-11.2, 11.2), (-10.4, 11.2), (-9.6, 11.2), (-8.8, 11.2), (-8, 11.2), (-7.2, 11.2), (-6.4, 11.2), (-5.6, 11.2), (-4.8, 11.2), (-4, 11.2), (-3.2, 11.2), (-2.4, 11.2), (-1.6, 11.2), (-0.8, 11.2), (0, 11.2), (0.8, 11.2), (1.6, 11.2), (2.4, 11.2), (3.2, 11.2), (4, 11.2), (4.8, 11.2), (5.6, 11.2), (6.4, 11.2), (7.2, 11.2), (8, 11.2), (8.8, 11.2), (9.6, 11.2), (10.4, 11.2), (11.2, 11.2), (12, 11.2), (12.8, 11.2), (13.6, 11.2), (14.4, 11.2), (15.2, 11.2), (16, 11.2), (-16, 12), (-15.2, 12), (-14.4, 12), (-13.6, 12), (-12.8, 12), (-12, 12), (-11.2, 12), (-10.4, 12), (-9.6, 12), (-8.8, 12), (-8, 12), (-7.2, 12), (-6.4, 12), (-5.6, 12), (-4.8, 12), (-4, 12), (-3.2, 12), (-2.4, 12), (-1.6, 12), (-0.8, 12), (0, 12), (0.8, 12), (1.6, 12), (2.4, 12), (3.2, 12), (4, 12), (4.8, 12), (5.6, 12), (6.4, 12), (7.2, 12), (8, 12), (8.8, 12), (9.6, 12), (10.4, 12), (11.2, 12), (12, 12), (12.8, 12), (13.6, 12), (14.4, 12), (15.2, 12), (16, 12), (-16, 12.8), (-15.2, 12.8), (-14.4, 12.8), (-13.6, 12.8), (-12.8, 12.8), (-12, 12.8), (-11.2, 12.8), (-10.4, 12.8), (-9.6, 12.8), (-8.8, 12.8), (-8, 12.8), (-7.2, 12.8), (-6.4, 12.8), (-5.6, 12.8), (-4.8, 12.8), (-4, 12.8), (-3.2, 12.8), (-2.4, 12.8), (-1.6, 12.8), (-0.8, 12.8), (0, 12.8), (0.8, 12.8), (1.6, 12.8), (2.4, 12.8), (3.2, 12.8), (4, 12.8), (4.8, 12.8), (5.6, 12.8), (6.4, 12.8), (7.2, 12.8), (8, 12.8), (8.8, 12.8), (9.6, 12.8), (10.4, 12.8), (11.2, 12.8), (12, 12.8), (12.8, 12.8), (13.6, 12.8), (14.4, 12.8), (15.2, 12.8), (16, 12.8), (-16, 13.6), (-15.2, 13.6), (-14.4, 13.6), (-13.6, 13.6), (-12.8, 13.6), (-12, 13.6), (-11.2, 13.6), (-10.4, 13.6), (-9.6, 13.6), (-8.8, 13.6), (-8, 13.6), (-7.2, 13.6), (-6.4, 13.6), (-5.6, 13.6), (-4.8, 13.6), (-4, 13.6), (-3.2, 13.6), (-2.4, 13.6), (-1.6, 13.6), (-0.8, 13.6), (0, 13.6), (0.8, 13.6), (1.6, 13.6), (2.4, 13.6), (3.2, 13.6), (4, 13.6), (4.8, 13.6), (5.6, 13.6), (6.4, 13.6), (7.2, 13.6), (8, 13.6), (8.8, 13.6), (9.6, 13.6), (10.4, 13.6), (11.2, 13.6), (12, 13.6), (12.8, 13.6), (13.6, 13.6), (14.4, 13.6), (15.2, 13.6), (16, 13.6), (-16, 14.4), (-15.2, 14.4), (-14.4, 14.4), (-13.6, 14.4), (-12.8, 14.4), (-12, 14.4), (-11.2, 14.4), (-10.4, 14.4), (-9.6, 14.4), (-8.8, 14.4), (-8, 14.4), (-7.2, 14.4), (-6.4, 14.4), (-5.6, 14.4), (-4.8, 14.4), (-4, 14.4), (-3.2, 14.4), (-2.4, 14.4), (-1.6, 14.4), (-0.8, 14.4), (0, 14.4), (0.8, 14.4), (1.6, 14.4), (2.4, 14.4), (3.2, 14.4), (4, 14.4), (4.8, 14.4), (5.6, 14.4), (6.4, 14.4), (7.2, 14.4), (8, 14.4), (8.8, 14.4), (9.6, 14.4), (10.4, 14.4), (11.2, 14.4), (12, 14.4), (12.8, 14.4), (13.6, 14.4), (14.4, 14.4), (15.2, 14.4), (16, 14.4), (-16, 15.2), (-15.2, 15.2), (-14.4, 15.2), (-13.6, 15.2), (-12.8, 15.2), (-12, 15.2), (-11.2, 15.2), (-10.4, 15.2), (-9.6, 15.2), (-8.8, 15.2), (-8, 15.2), (-7.2, 15.2), (-6.4, 15.2), (-5.6, 15.2), (-4.8, 15.2), (-4, 15.2), (-3.2, 15.2), (-2.4, 15.2), (-1.6, 15.2), (-0.8, 15.2), (0, 15.2), (0.8, 15.2), (1.6, 15.2), (2.4, 15.2), (3.2, 15.2), (4, 15.2), (4.8, 15.2), (5.6, 15.2), (6.4, 15.2), (7.2, 15.2), (8, 15.2), (8.8, 15.2), (9.6, 15.2), (10.4, 15.2), (11.2, 15.2), (12, 15.2), (12.8, 15.2), (13.6, 15.2), (14.4, 15.2), (15.2, 15.2), (16, 15.2), (-16, 16), (-15.2, 16), (-14.4, 16), (-13.6, 16), (-12.8, 16), (-12, 16), (-11.2, 16), (-10.4, 16), (-9.6, 16), (-8.8, 16), (-8, 16), (-7.2, 16), (-6.4, 16), (-5.6, 16), (-4.8, 16), (-4, 16), (-3.2, 16), (-2.4, 16), (-1.6, 16), (-0.8, 16), (0, 16), (0.8, 16), (1.6, 16), (2.4, 16), (3.2, 16), (4, 16), (4.8, 16), (5.6, 16), (6.4, 16), (7.2, 16), (8, 16), (8.8, 16), (9.6, 16), (10.4, 16), (11.2, 16), (12, 16), (12.8, 16), (13.6, 16), (14.4, 16), (15.2, 16), (16, 16)]
+    }
+
+    over "Materials"
+    {
+        over "material"
+        {
+            over "pbr_shader"
+            {
+                float inputs:metallic = 0
+                float inputs:metallic.connect = None
+                normal3f inputs:normal = (0, 0, 1)
+                normal3f inputs:normal.connect = None
+                float inputs:roughness = 0.95
+                float inputs:roughness.connect = None
+            }
+        }
+    }
+}
+

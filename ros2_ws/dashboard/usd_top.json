@@ -1,0 +1,1 @@
+{"id": "usd_base", "name": "Floresta USD \u00b7 mapa base", "image": "/usd_top.png", "bounds": [-60, -60, 60, 60], "frame": "World", "units": "m", "north": "unreferenced", "source": "forest_ugv_ros_fixed.usdc"}

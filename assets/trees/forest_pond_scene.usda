@@ -1,0 +1,44 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Forest" (
+        prepend references = @forest_pond_layout.usda@</scene>
+    )
+    {
+        float xformOp:rotateX = 90
+        float3 xformOp:scale = (0.01, 0.01, 0.01)
+        uniform token[] xformOpOrder = ["xformOp:rotateX", "xformOp:scale"]
+    }
+
+    def DomeLight "Sky"
+    {
+        float inputs:intensity = 650
+    }
+
+    def DistantLight "Sun"
+    {
+        float inputs:angle = 3
+        float inputs:intensity = 1800
+        float3 xformOp:rotateXYZ = (-35, -25, -25)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+
+    def Camera "Overview"
+    {
+        float2 clippingRange = (0.1, 1000)
+        float focalLength = 32
+        matrix4d xformOp:transform = ( (0.7779411802037216, 0.6283371070876215, 0, 0), (-0.32264869542183744, 0.3994698133794177, 0.8580918875861722, -0), (0.5391709742612517, -0.667545015752026, 0.513496165963097, 0), (42.00000000000001, -52.00000000000001, 43.000000000000014, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def PhysicsScene "PhysicsScene"
+    {
+    }
+}
+

@@ -1,0 +1,29 @@
+#usda 1.0
+(
+    subLayers = [
+        @Low_Poly_Tree_Scene_Free.usdz@
+    ]
+)
+
+over "scene"
+{
+    over "Materials"
+    {
+        over "Leaves"
+        {
+            over "pbr_shader"
+            {
+                float inputs:opacityThreshold = 0.5
+            }
+        }
+
+        over "Grass_C"
+        {
+            over "pbr_shader"
+            {
+                float inputs:opacityThreshold = 0.5
+            }
+        }
+    }
+}
+

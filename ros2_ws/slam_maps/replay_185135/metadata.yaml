@@ -1,0 +1,46 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 265100014000
+  starting_time:
+    nanoseconds_since_epoch: 225316678000
+  message_count: 54
+  topics_with_message_count:
+    - topic_metadata:
+        name: /tf
+        type: tf2_msgs/msg/TFMessage
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 18
+    - topic_metadata:
+        name: /zed/image/compressed
+        type: sensor_msgs/msg/CompressedImage
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 18
+    - topic_metadata:
+        name: /slam/cloud_map
+        type: sensor_msgs/msg/PointCloud2
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 18
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - replay_185135_0.mcap
+  files:
+    - path: replay_185135_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 225316678000
+      duration:
+        nanoseconds: 265100014000
+      message_count: 108
+  custom_data: ~
+  ros_distro: jazzy

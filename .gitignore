@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/assets/
+!/ros2_ws/
+
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+/ros2_ws/*_status.json
+/ros2_ws/navigation_command.json
+/ros2_ws/slam_maps/*.db-shm
+/ros2_ws/slam_maps/*.db-wal

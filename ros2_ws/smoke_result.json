@@ -1,0 +1,18 @@
+{
+  "messages": 238,
+  "steps": 3525,
+  "last": {
+    "rr_steering": -0.0001,
+    "rl_steering": 0.0,
+    "fr_steering": 0.0003,
+    "fl_steering": 0.1974,
+    "gpr_rx_tilt": -0.0005,
+    "gpr_tx_tilt": -0.0005,
+    "rr_wheel_drive": 0.0157,
+    "rl_wheel_drive": 0.0287,
+    "fr_wheel_drive": -0.006,
+    "fl_wheel_drive": -0.0255,
+    "gpr_rx_pol": 0.0,
+    "gpr_tx_pol": 0.0
+  }
+}

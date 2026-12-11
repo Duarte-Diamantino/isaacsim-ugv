@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+source /opt/ros/jazzy/setup.bash
+source /mnt/c/isaacsim/ros2_ws/install/setup.bash
+export ROS_DOMAIN_ID=17
+unset ROS_LOCALHOST_ONLY
+export ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
+unset ROS_STATIC_PEERS
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+export CYCLONEDDS_URI=file:///mnt/c/isaacsim/ros2_ws/cyclonedds_wsl.xml
+unset FASTRTPS_DEFAULT_PROFILES_FILE
+unset FASTDDS_DEFAULT_PROFILES_FILE

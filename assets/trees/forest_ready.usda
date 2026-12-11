@@ -1,0 +1,54 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Perspective = {
+                double3 position = (48, -60, 44)
+                double3 target = (0, 0, 4)
+            }
+        }
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Forest" (
+        prepend references = @forest_v2.usda@</scene>
+    )
+    {
+        float xformOp:rotateX = 90
+        float3 xformOp:scale = (0.01, 0.01, 0.01)
+        double3 xformOp:translate = (0, 0, 1.6)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+    }
+
+    def DomeLight "Sky"
+    {
+        color3f inputs:color = (0.85, 0.92, 1)
+        float inputs:intensity = 650
+    }
+
+    def DistantLight "Sun"
+    {
+        float inputs:angle = 2
+        float inputs:intensity = 2200
+        float3 xformOp:rotateXYZ = (-35, -25, -25)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+
+    def Camera "Overview"
+    {
+        float2 clippingRange = (0.1, 1000)
+        float focalLength = 28
+        matrix4d xformOp:transform = ( (0.7808688094430303, 0.6246950475544243, 0, 0), (-0.2884573713814046, 0.3605717142267557, 0.8870064169978191, -0), (0.5541085158475322, -0.6926356448094151, 0.46175709653961006, 0), (47.99999999999999, -59.99999999999999, 44.00000000000001, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def PhysicsScene "PhysicsScene"
+    {
+    }
+}
+
