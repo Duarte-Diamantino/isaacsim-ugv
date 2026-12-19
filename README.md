@@ -2,7 +2,7 @@
 
 **Ensaio 4 de 5 · A gravar**
 
-2026-12-19T20:42:49 · Hora local do PC  
+2026-12-19T20:43:20 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
 3 de 5 concluídos · 0 falhas de navegação
 
@@ -11,7 +11,7 @@
 | 1 | 2312 | concluído | 4/4 | 71.7 s |
 | 2 | 4781 | concluído | 4/4 | 71.9 s |
 | 3 | 10399 | concluído | 4/4 | 72.7 s |
-| 4 | 28151 | em curso | 2/4 | 43.5 s |
+| 4 | 28151 | em curso | 3/4 | 47.4 s |
 | 5 | 45137 | na fila | 0/4 | — |
 
 ### Ensaio 1
