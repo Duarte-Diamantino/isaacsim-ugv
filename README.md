@@ -1,15 +1,15 @@
 # Piloto de navegação · ZED 2i Wide
 
-**Ensaio 2 de 5 · A criar vídeo**
+**Ensaio 2 de 5 · concluído**
 
-2026-12-19T20:21:40 · Hora local do PC  
+2026-12-19T20:23:02 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
-1 de 5 concluídos · 0 falhas de navegação
+2 de 5 concluídos · 0 falhas de navegação
 
 | Ensaio | Semente | Estado | Pontos | Tempo sim. |
 |---|---|---|---|---|
 | 1 | 2312 | concluído | 4/4 | 71.7 s |
-| 2 | 4781 | a criar vídeo | 4/4 | 71.9 s |
+| 2 | 4781 | concluído | 4/4 | 71.9 s |
 | 3 | 10399 | na fila | 0/4 | — |
 | 4 | 28151 | na fila | 0/4 | — |
 | 5 | 45137 | na fila | 0/4 | — |
@@ -28,10 +28,14 @@
 5.70 m · ATE 3D · SLAM **0.86 cm** · Odometria **0.63 cm**  
 1026 poses comuns · 3 bloqueios · 418 grelhas direcionais
 
+[Ver vídeo](https://raw.githubusercontent.com/Duarte-Diamantino/isaacsim-ugv/codex/piloto-20261219-1952/ensaio-2.mp4)  
+[Mapa e trajetórias](ensaio-2.png)  
+![Mapa final](ensaio-2.png)
 
 ## Variação entre ensaios concluídos
 
-ATE médio do SLAM **0.936 cm** em 1 ensaio(s).  
+ATE médio do SLAM **0.898 cm** em 2 ensaio(s).  
+Desvio padrão amostral 0.055 cm · Margem indicativa de 95% ±0.492 cm.
 
 [Resultados CSV](resultados.csv) · [Estatísticas](estatisticas.json)
 

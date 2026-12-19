@@ -1,29 +1,39 @@
 {
-  "sucessos": 1,
+  "sucessos": 2,
   "falhas_de_navegacao": 0,
   "slam_ate_cm": {
-    "n": 1,
-    "media": 0.93621,
-    "mediana": 0.93621
+    "n": 2,
+    "media": 0.8975150000000001,
+    "mediana": 0.8975150000000001,
+    "desvio_padrao": 0.05472299379602688,
+    "margem_95": 0.49166640899999975
   },
   "odom_ate_cm": {
-    "n": 1,
-    "media": 1.00359,
-    "mediana": 1.00359
+    "n": 2,
+    "media": 0.816485,
+    "mediana": 0.816485,
+    "desvio_padrao": 0.2646064285878179,
+    "margem_95": 2.3773935509999995
   },
   "slam_rpe_1s_cm": {
-    "n": 1,
-    "media": 0.24342,
-    "mediana": 0.24342
+    "n": 2,
+    "media": 0.248755,
+    "mediana": 0.248755,
+    "desvio_padrao": 0.0075448293552604516,
+    "margem_95": 0.0677875769999999
   },
   "distancia_m": {
-    "n": 1,
-    "media": 5.7032,
-    "mediana": 5.7032
+    "n": 2,
+    "media": 5.7036999999999995,
+    "mediana": 5.7036999999999995,
+    "desvio_padrao": 0.0007071067811867837,
+    "margem_95": 0.006353100000002121
   },
   "tempo_s": {
-    "n": 1,
-    "media": 71.73,
-    "mediana": 71.73
+    "n": 2,
+    "media": 71.80000000000001,
+    "mediana": 71.80000000000001,
+    "desvio_padrao": 0.09899494936611705,
+    "margem_95": 0.8894340000000035
   }
 }
