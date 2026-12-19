@@ -1,4 +1,29 @@
 {
-  "sucessos": 0,
-  "falhas_de_navegacao": 0
+  "sucessos": 1,
+  "falhas_de_navegacao": 0,
+  "slam_ate_cm": {
+    "n": 1,
+    "media": 0.93621,
+    "mediana": 0.93621
+  },
+  "odom_ate_cm": {
+    "n": 1,
+    "media": 1.00359,
+    "mediana": 1.00359
+  },
+  "slam_rpe_1s_cm": {
+    "n": 1,
+    "media": 0.24342,
+    "mediana": 0.24342
+  },
+  "distancia_m": {
+    "n": 1,
+    "media": 5.7032,
+    "mediana": 5.7032
+  },
+  "tempo_s": {
+    "n": 1,
+    "media": 71.73,
+    "mediana": 71.73
+  }
 }
