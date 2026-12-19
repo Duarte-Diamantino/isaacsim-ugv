@@ -1,8 +1,8 @@
 # Piloto de navegação · ZED 2i Wide
 
-**Ensaio 2 de 5 · concluído**
+**Ensaio 3 de 5 · A iniciar o Isaac**
 
-2026-12-19T20:23:02 · Hora local do PC  
+2026-12-19T20:23:07 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
 2 de 5 concluídos · 0 falhas de navegação
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | 1 | 2312 | concluído | 4/4 | 71.7 s |
 | 2 | 4781 | concluído | 4/4 | 71.9 s |
-| 3 | 10399 | na fila | 0/4 | — |
+| 3 | 10399 | a iniciar | 0/4 | 0.0 s |
 | 4 | 28151 | na fila | 0/4 | — |
 | 5 | 45137 | na fila | 0/4 | — |
 
