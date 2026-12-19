@@ -1,6 +1,6 @@
 ensaio,semente,estado,pontos,tempo_s,distancia_m,poses,odom_ate_cm,slam_ate_cm,slam_rpe_1s_cm,bloqueios,setas,bag_gb
 1,2312,concluído,4,71.73,5.7032,1003,1.00359,0.93621,0.24342,5,394,14.782
-2,4781,em curso,1,9.2,,,,,,,,
+2,4781,em curso,1,21.8,,,,,,,,
 3,10399,na fila,,,,,,,,,,
 4,28151,na fila,,,,,,,,,,
 5,45137,na fila,,,,,,,,,,
