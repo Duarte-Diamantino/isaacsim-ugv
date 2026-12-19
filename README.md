@@ -1,8 +1,8 @@
 # Piloto de navegação · ZED 2i Wide
 
-**Ensaio 5 de 5 · falhou**
+**Campanha terminada**
 
-2026-12-19T21:00:59 · Hora local do PC  
+2026-12-19T21:01:05 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
 4 de 5 concluídos · 1 falhas de navegação
 
