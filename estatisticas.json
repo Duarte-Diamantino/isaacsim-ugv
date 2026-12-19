@@ -1,6 +1,6 @@
 {
   "sucessos": 4,
-  "falhas_de_navegacao": 0,
+  "falhas_de_navegacao": 1,
   "slam_ate_cm": {
     "n": 4,
     "media": 1.1288475,
