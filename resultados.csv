@@ -1,5 +1,5 @@
 ensaio,semente,estado,pontos,tempo_s,distancia_m,poses,odom_ate_cm,slam_ate_cm,slam_rpe_1s_cm,bloqueios,setas,bag_gb
-1,2312,a iniciar,0,0,,,,,,,,
+1,2312,em curso,0,7.5,,,,,,,,
 2,4781,na fila,,,,,,,,,,
 3,10399,na fila,,,,,,,,,,
 4,28151,na fila,,,,,,,,,,
