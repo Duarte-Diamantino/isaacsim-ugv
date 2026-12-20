@@ -1,14 +1,16 @@
 # Fase 2 · Primeiros 25 m do lago · ZED 2i Wide
 
-**Ensaio 1 · A iniciar o Isaac**
+**Ensaio 1 · A gravar**
 
-2026-12-20T17:32:39 · Hora local do PC  
+2026-12-20T17:33:58 · Hora local do PC  
 7 waypoint(s) · DWA com SLAM · Setas em paralelo  
 Concluídos 0/1 · Falhas de navegação 0 · Falhas técnicas 0
 
 | Ensaio | Semente | Estado | Pontos | Tempo sim. |
 |---|---|---|---|---|
-| 1 | 2312 | a iniciar | 0/7 | 0.0 s |
+| 1 | 2312 | em curso | 1/7 | 6.7 s |
+
+RAM disponível no PC · 71.8 GiB na última leitura
 
 [Resultados CSV](resultados.csv) · [Estatísticas](estatisticas.json)
 
