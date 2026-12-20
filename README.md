@@ -1,8 +1,8 @@
 # Fase 2 · Primeiros 25 m do lago · ZED 2i Wide
 
-**Ensaio 1 · inválido**
+**Fase 2 terminada**
 
-2026-12-20T18:31:29 · Hora local do PC  
+2026-12-20T18:31:40 · Hora local do PC  
 7 waypoint(s) · DWA com SLAM · Setas em paralelo  
 Concluídos 0/1 · Falhas de navegação 0 · Falhas técnicas 0
 
