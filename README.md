@@ -3,9 +3,9 @@
 Original · piloto-20261219-1952 · Avaliação separada das médias do piloto.
 Limite de progresso de 60 s simulados e comunicação de 60 s reais.
 
-**Ensaio 5 · concluído**
+**Repetição terminada**
 
-2026-12-20T16:48:54 · Hora local do PC  
+2026-12-20T16:48:59 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
 Concluídos 1/1 · Falhas de navegação 0 · Falhas técnicas 0
 
