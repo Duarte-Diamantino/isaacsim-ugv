@@ -5,13 +5,13 @@ Limite de progresso de 60 s simulados e comunicação de 60 s reais.
 
 **Ensaio 5 · A gravar**
 
-2026-12-20T16:36:18 · Hora local do PC  
+2026-12-20T16:36:47 · Hora local do PC  
 4 waypoint(s) · DWA com SLAM · Setas em paralelo  
 Concluídos 0/1 · Falhas de navegação 0 · Falhas técnicas 0
 
 | Ensaio | Semente | Estado | Pontos | Tempo sim. |
 |---|---|---|---|---|
-| 5 | 45137 | em curso | 0/4 | 4.7 s |
+| 5 | 45137 | em curso | 1/4 | 8.6 s |
 
 [Resultados CSV](resultados.csv) · [Estatísticas](estatisticas.json)
 
