@@ -10,7 +10,13 @@ Concluídos 0/1 · Falhas de navegação 0 · Falhas técnicas 0
 |---|---|---|---|---|
 | 1 | 2312 | a criar vídeo | 7/7 | 524.9 s |
 
-RAM disponível no PC · 36.2 GiB na última leitura
+RAM disponível no PC · 36.0 GiB na última leitura
+
+[Vista da ZED · pontos 1 e 2](https://raw.githubusercontent.com/Duarte-Diamantino/isaacsim-ugv/codex/piloto-fase2-20261220-173235/a1-parcial-02.mp4)
+
+[Vista da ZED · pontos 3 e 4](https://raw.githubusercontent.com/Duarte-Diamantino/isaacsim-ugv/codex/piloto-fase2-20261220-173235/a1-parcial-04.mp4)
+
+[Vista da ZED · pontos 5 e 6](https://raw.githubusercontent.com/Duarte-Diamantino/isaacsim-ugv/codex/piloto-fase2-20261220-173235/a1-parcial-06.mp4)
 
 ### Ensaio 1
 
