@@ -2,15 +2,15 @@
 
 **Ensaio 1 · A gravar**
 
-2026-12-20T17:53:57 · Hora local do PC  
+2026-12-20T17:55:30 · Hora local do PC  
 7 waypoint(s) · DWA com SLAM · Setas em paralelo  
 Concluídos 0/1 · Falhas de navegação 0 · Falhas técnicas 0
 
 | Ensaio | Semente | Estado | Pontos | Tempo sim. |
 |---|---|---|---|---|
-| 1 | 2312 | em curso | 4/7 | 232.0 s |
+| 1 | 2312 | em curso | 4/7 | 249.5 s |
 
-RAM disponível no PC · 53.5 GiB na última leitura
+RAM disponível no PC · 52.0 GiB na última leitura
 
 [Resultados CSV](resultados.csv) · [Estatísticas](estatisticas.json)
 
